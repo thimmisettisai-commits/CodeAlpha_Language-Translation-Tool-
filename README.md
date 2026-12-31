@@ -43,43 +43,41 @@ T. Anil Sai
 
 ## SOURCE CODE ##
 
-print("🤖 AI FAQ CHATBOT")
-print("Welcome! Ask me questions about AI and Python.")
-print("Type 'bye' to exit.")
+print("===================================")
+print("       FAQ CHATBOT")
+print("===================================")
 
 faqs = {
-    "what is ai": "AI stands for Artificial Intelligence. It makes computers perform tasks that normally require human intelligence.",
-
-    "what is machine learning": "Machine Learning is a branch of AI that helps computers learn from data.",
-
-    "what is python": "Python is a popular programming language used in AI, web development and data science.",
-
-    "what is chatbot": "A chatbot is a computer program that communicates with users and answers their questions.",
-
-    "what is nlp": "NLP stands for Natural Language Processing. It helps computers understand human language.",
-
-    "what is deep learning": "Deep Learning is a part of Machine Learning that uses neural networks.",
-
-    "what is dataset": "A dataset is a collection of information used to train and test machine learning models.",
-
-    "what is ai used for": "AI is used in healthcare, education, banking, robotics and many other fields."
+    "hello": "Hello! Welcome to our chatbot.",
+    "hi": "Hi! How can I help you?",
+    "what is ai": "AI stands for Artificial Intelligence.",
+    "what is python": "Python is a popular programming language.",
+    "what is machine learning": "Machine Learning is a branch of AI that allows computers to learn from data.",
+    "what is your name": "I am an FAQ Chatbot.",
+    "how are you": "I am fine! Thank you for asking.",
+    "what is internship": "An internship provides practical work experience.",
+    "who developed you": "I was developed using Python.",
+    "bye": "Goodbye! Have a nice day."
 }
 
+print("\nWelcome! Ask me a question.")
+print("Type 'exit' to stop the chatbot.\n")
+
 while True:
+    user_input = input("You: ").lower().strip()
 
-    question = input("\nYou: ").lower().strip()
-
-    if question == "bye":
-        print("Bot: Thank you! Goodbye!")
+    if user_input == "exit":
+        print("Bot: Thank you for chatting. Goodbye!")
         break
 
-    answer = faqs.get(question)
-
-    if answer:
-        print("Bot:", answer)
+    elif user_input in faqs:
+        print("Bot:", faqs[user_input])
 
     else:
-        print("Bot: Sorry, I don't know that answer. Please ask another question.")
+        print("Bot: Sorry, I don't know the answer. Please try another question.")
+Show message actions
+
+
 
 ## OUTPUT ##
 
